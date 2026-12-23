@@ -17,7 +17,6 @@ call plug#begin('~/.local/share/nvim/site/plugged')
   Plug 'ryanoasis/vim-devicons'
   Plug 'tpope/vim-eunuch'
   " colors
-  Plug 'norcalli/nvim-colorizer.lua'
   Plug 'junegunn/rainbow_parentheses.vim'
   " text helpers
   Plug 'ntpeters/vim-better-whitespace'
@@ -44,4 +43,3 @@ source ~/.config/nvim/plugins/signify.vim
 source ~/.config/nvim/plugins/rainbow_parentheses.vim
 source ~/.config/nvim/plugins/sneak.vim
 source ~/.config/nvim/plugins/quickscope.vim
-lua require'plug-colorizer'
